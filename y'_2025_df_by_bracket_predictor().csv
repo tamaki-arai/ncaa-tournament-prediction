@@ -1,0 +1,383 @@
+,TEAM,POSTSEASON_RANK (PREDICTED)
+0,Abilene Christian,0.0
+1,Air Force,0.0
+2,Akron,0.0
+3,Alabama,6.0
+4,Alabama A&M,0.0
+5,Alabama St.,0.0
+6,Albany,0.0
+7,Alcorn St.,0.0
+8,American,0.0
+9,Appalachian St.,0.0
+10,Arizona,2.0
+11,Arizona St.,0.0
+12,Arkansas,1.0
+13,Arkansas Little Rock,0.0
+14,Arkansas Pine Bluff,0.0
+15,Arkansas St.,0.0
+16,Army,0.0
+17,Auburn,6.0
+18,Austin Peay,0.0
+19,BYU,4.0
+20,Ball St.,0.0
+21,Baylor,1.0
+22,Bellarmine,0.0
+23,Belmont,0.0
+24,Bethune Cookman,0.0
+25,Binghamton,0.0
+26,Boise St.,0.0
+27,Boston College,0.0
+28,Boston University,0.0
+29,Bowling Green,0.0
+30,Bradley,0.0
+31,Brown,0.0
+32,Bryant,0.0
+33,Bucknell,0.0
+34,Buffalo,0.0
+35,Butler,0.0
+36,Cal Baptist,0.0
+37,Cal Poly,0.0
+38,Cal St. Bakersfield,0.0
+39,Cal St. Fullerton,0.0
+40,Cal St. Northridge,0.0
+41,California,0.0
+42,Campbell,0.0
+43,Canisius,0.0
+44,Central Arkansas,0.0
+45,Central Connecticut,0.0
+46,Central Michigan,0.0
+47,Charleston,0.0
+48,Charleston Southern,0.0
+49,Charlotte,0.0
+50,Chattanooga,0.0
+51,Chicago St.,0.0
+52,Cincinnati,1.0
+53,Clemson,3.0
+54,Cleveland St.,0.0
+55,Coastal Carolina,0.0
+56,Colgate,0.0
+57,College of Charleston,0.0
+58,Colorado,0.0
+59,Colorado St.,2.0
+60,Columbia,0.0
+61,Connecticut,0.0
+62,Coppin St.,0.0
+63,Coppin St.112.4,1.0
+64,Cornell,0.0
+65,Creighton,2.0
+66,Dartmouth,0.0
+67,Davidson,0.0
+68,Dayton,0.0
+69,DePaul,0.0
+70,Delaware,0.0
+71,Delaware St.,0.0
+72,Denver,0.0
+73,Detroit,0.0
+74,Detroit Mercy,0.0
+75,Dixie St.,0.0
+76,Drake,0.0
+77,Drexel,0.0
+78,Duke,6.0
+79,Duquesne,0.0
+80,East Carolina,0.0
+81,East Tennessee St.,0.0
+82,Eastern Illinois,0.0
+83,Eastern Kentucky,0.0
+84,Eastern Michigan,0.0
+85,Eastern Washington,0.0
+86,Elon,0.0
+87,Evansville,0.0
+88,FIU,0.0
+89,Fairfield,0.0
+90,Fairleigh Dickinson,0.0
+91,Florida,7.0
+92,Florida A&M,0.0
+93,Florida Atlantic,0.0
+94,Florida Gulf Coast,0.0
+95,Florida St.,0.0
+96,Fordham,0.0
+97,Fort Wayne,0.0
+98,Fresno St.,0.0
+99,Furman,0.0
+100,Gardner Webb,0.0
+101,George Mason,0.0
+102,George Washington,0.0
+103,Georgetown,0.0
+104,Georgia,1.0
+105,Georgia Southern,0.0
+106,Georgia St.,0.0
+107,Georgia Tech,0.0
+108,Gonzaga,5.0
+109,Grambling St.,0.0
+110,Grand Canyon,0.0
+111,Green Bay,0.0
+112,Hampton,0.0
+113,Hartford,0.0
+114,Harvard,0.0
+115,Hawaii,0.0
+116,High Point,0.0
+117,Hofstra,0.0
+118,Holy Cross,0.0
+119,Houston,6.0
+120,Houston Baptist,0.0
+121,Houston Christian,0.0
+122,Howard,0.0
+123,IPFW,0.0
+124,IU Indy,0.0
+125,IUPUI,0.0
+126,Idaho,0.0
+127,Idaho St.,0.0
+128,Illinois,3.0
+129,Illinois Chicago,0.0
+130,Illinois St.,0.0
+131,Incarnate Word,0.0
+132,Indiana,0.0
+133,Indiana St.,0.0
+134,Iona,0.0
+135,Iowa,0.0
+136,Iowa St.,3.0
+137,Jackson St.,0.0
+138,Jacksonville,0.0
+139,Jacksonville St.,0.0
+140,James Madison,0.0
+141,Kansas,2.0
+142,Kansas St.,0.0
+143,Kennesaw St.,0.0
+144,Kent St.,0.0
+145,Kentucky,4.0
+146,LIU,0.0
+147,LIU Brooklyn,0.0
+148,LSU,0.0
+149,La Salle,0.0
+150,Lafayette,0.0
+151,Lamar,0.0
+152,Le Moyne,0.0
+153,Lehigh,0.0
+154,Liberty,0.0
+155,Lindenwood,0.0
+156,Lipscomb,0.0
+157,Little Rock,0.0
+158,Long Beach St.,0.0
+159,Longwood,0.0
+160,Louisiana,0.0
+161,Louisiana Lafayette,0.0
+162,Louisiana Monroe,0.0
+163,Louisiana Tech,0.0
+164,Louisville,3.0
+165,Loyola Chicago,0.0
+166,Loyola MD,0.0
+167,Loyola Marymount,0.0
+168,Maine,0.0
+169,Manhattan,0.0
+170,Marist,0.0
+171,Marquette,3.0
+172,Marshall,0.0
+173,Maryland,3.0
+174,Maryland Eastern Shore,0.0
+175,Massachusetts,0.0
+176,McNeese St.,0.0
+177,Memphis,0.0
+178,Mercer,0.0
+179,Mercyhurst,0.0
+180,Merrimack,0.0
+181,Miami FL,0.0
+182,Miami OH,0.0
+183,Michigan,2.0
+184,Michigan St.,4.0
+185,Middle Tennessee,0.0
+186,Milwaukee,0.0
+187,Minnesota,0.0
+188,Mississippi,3.0
+189,Mississippi St.,2.0
+190,Mississippi Valley St.,0.0
+191,Missouri,4.0
+192,Missouri St.,0.0
+193,Monmouth,0.0
+194,Montana,0.0
+195,Montana St.,0.0
+196,Morehead St.,0.0
+197,Morgan St.,0.0
+198,Mount St. Mary's,0.0
+199,Murray St.,0.0
+200,N.C. State,0.0
+201,NJIT,0.0
+202,Navy,0.0
+203,Nebraska,0.0
+204,Nebraska Omaha,0.0
+205,Nevada,0.0
+206,New Hampshire,0.0
+207,New Mexico,1.0
+208,New Mexico St.,0.0
+209,New Orleans,0.0
+210,Niagara,0.0
+211,Nicholls St.,0.0
+212,Norfolk St.,0.0
+213,North Alabama,0.0
+214,North Carolina,2.0
+215,North Carolina A&T,0.0
+216,North Carolina Central,0.0
+217,North Carolina St.,0.0
+218,North Dakota,0.0
+219,North Dakota St.,0.0
+220,North Florida,0.0
+221,North Texas,0.0
+222,Northeastern,0.0
+223,Northern Arizona,0.0
+224,Northern Colorado,0.0
+225,Northern Illinois,0.0
+226,Northern Iowa,0.0
+227,Northern Kentucky,0.0
+228,Northwestern,1.0
+229,Northwestern St.,0.0
+230,Notre Dame,0.0
+231,Oakland,0.0
+232,Ohio,0.0
+233,Ohio St.,4.0
+234,Oklahoma,0.0
+235,Oklahoma St.,0.0
+236,Old Dominion,0.0
+237,Oral Roberts,0.0
+238,Oregon,1.0
+239,Oregon St.,0.0
+240,Pacific,0.0
+241,Penn,0.0
+242,Penn St.,0.0
+243,Pepperdine,0.0
+244,Pittsburgh,0.0
+245,Portland,0.0
+246,Portland St.,0.0
+247,Prairie View A&M,0.0
+248,Presbyterian,0.0
+249,Princeton,0.0
+250,Providence,0.0
+251,Purdue,4.0
+252,Purdue Fort Wayne,0.0
+253,Queens,0.0
+254,Quinnipiac,0.0
+255,Radford,0.0
+256,Rhode Island,0.0
+257,Rice,0.0
+258,Richmond,0.0
+259,Rider,0.0
+260,Robert Morris,0.0
+261,Rutgers,0.0
+262,SIU Edwardsville,0.0
+263,SMU,1.0
+264,Sacramento St.,0.0
+265,Sacred Heart,0.0
+266,Saint Francis,0.0
+267,Saint Joseph's,0.0
+268,Saint Louis,0.0
+269,Saint Mary's,2.0
+270,Saint Peter's,0.0
+271,Sam Houston St.,0.0
+272,Samford,0.0
+273,San Diego,0.0
+274,San Diego St.,0.0
+275,San Francisco,0.0
+276,San Jose St.,0.0
+277,Santa Clara,0.0
+278,Savannah St.,0.0
+279,Seattle,0.0
+280,Seton Hall,0.0
+281,Siena,0.0
+282,South Alabama,0.0
+283,South Carolina,0.0
+284,South Carolina St.,0.0
+285,South Dakota,0.0
+286,South Dakota St.,0.0
+287,South Florida,0.0
+288,Southeast Missouri St.,0.0
+289,Southeastern Louisiana,0.0
+290,Southern,0.0
+291,Southern Illinois,0.0
+292,Southern Indiana,0.0
+293,Southern Miss,0.0
+294,Southern Utah,0.0
+295,St. Bonaventure,0.0
+296,St. Francis NY,0.0
+297,St. Francis PA,0.0
+298,St. John's,3.0
+299,St. Thomas,0.0
+300,Stanford,0.0
+301,Stephen F. Austin,0.0
+302,Stetson,0.0
+303,Stonehill,0.0
+304,Stony Brook,0.0
+305,Syracuse,0.0
+306,TCU,0.0
+307,Tarleton St.,0.0
+308,Temple,0.0
+309,Tennessee,4.0
+310,Tennessee Martin,0.0
+311,Tennessee St.,0.0
+312,Tennessee Tech,0.0
+313,Texas,1.0
+314,Texas A&M,2.0
+315,Texas A&M Commerce,0.0
+316,Texas A&M Corpus Chris,0.0
+317,Texas Southern,0.0
+318,Texas St.,0.0
+319,Texas Tech,6.0
+320,The Citadel,0.0
+321,Toledo,0.0
+322,Towson,0.0
+323,Troy,0.0
+324,Tulane,0.0
+325,Tulsa,0.0
+326,UAB,0.0
+327,UC Davis,0.0
+328,UC Irvine,0.0
+329,UC Riverside,0.0
+330,UC San Diego,0.0
+331,UC Santa Barbara,0.0
+332,UCF,0.0
+333,UCLA,3.0
+334,UMBC,0.0
+335,UMKC,0.0
+336,UMass Lowell,0.0
+337,UNC Asheville,0.0
+338,UNC Greensboro,0.0
+339,UNC Wilmington,0.0
+340,UNLV,0.0
+341,USC,0.0
+342,USC Upstate,0.0
+343,UT Arlington,0.0
+344,UT Arlington WAC,0.0
+345,UT Rio Grande Valley,0.0
+346,UTEP,0.0
+347,UTSA,0.0
+348,Utah,0.0
+349,Utah St.,0.0
+350,Utah Tech,0.0
+351,Utah Valley,0.0
+352,VCU,1.0
+353,VMI,0.0
+354,Valparaiso,0.0
+355,Vanderbilt,0.0
+356,Vermont,0.0
+357,Villanova,0.0
+358,Virginia,0.0
+359,Virginia Tech,0.0
+360,Wagner,0.0
+361,Wagner NEC,0.0
+362,Wake Forest,1.0
+363,Washington,0.0
+364,Washington St.,0.0
+365,Weber St.,0.0
+366,West Georgia,0.0
+367,West Virginia,2.0
+368,Western Carolina,0.0
+369,Western Illinois,0.0
+370,Western Kentucky,0.0
+371,Western Michigan,0.0
+372,Wichita St.,0.0
+373,William & Mary,0.0
+374,Winthrop,0.0
+375,Wisconsin,5.0
+376,Wofford,0.0
+377,Wright St.,0.0
+378,Wyoming,0.0
+379,Xavier,2.0
+380,Yale,0.0
+381,Youngstown St.,0.0
